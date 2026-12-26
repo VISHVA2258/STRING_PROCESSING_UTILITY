@@ -1,5 +1,4 @@
 # STRING_PROCESSING_UTILITY
-# String Processing Utility
 
 A menu-driven C program that performs basic string operations.
 Mini project for 26GE005 Problem Solving Using C.
