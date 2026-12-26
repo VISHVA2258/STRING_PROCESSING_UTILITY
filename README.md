@@ -21,7 +21,7 @@ gcc string_utility.c -o string_utility
 ## Sample Output
 Screenshots are in the `screenshots/` folder.
 
-![Reverse and palindrome](IMG_4731.png)
+[Reverse and palindrome](IMG_4731.png)
 ![Vowels and invalid input](screenshots/2_vowels_invalid.png)
 ![Exit](screenshots/3_exit.png)
 ![More tests](screenshots/4_more_tests.png)
